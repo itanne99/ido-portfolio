@@ -1095,10 +1095,10 @@
   resolved "https://registry.yarnpkg.com/@secretlint/resolver/-/resolver-13.0.2.tgz#bf14471c65221cb53172d013fb7f4eb07b3da8f7"
   integrity sha512-Ko50V0P3YAtEO20xBTczOzguBVk6+taSqkoAPHoOSdsTsSq1gzeYggY1UC8vVEHPGyRp/mb2QOuwIShdJZ8JFg==
 
-"@secretlint/secretlint-rule-preset-recommend@^13.0.2":
-  version "13.0.2"
-  resolved "https://registry.yarnpkg.com/@secretlint/secretlint-rule-preset-recommend/-/secretlint-rule-preset-recommend-13.0.2.tgz#02de31f6f128521f4582628b0c7bac81d5eb9d0e"
-  integrity sha512-D03Kw51qOgffj9zNlJFZUarVmP8zGcCZNi7A14+vZtHskbbBPEsS/f09idb48rrlMSaRMBN29IkqfbmPyL9xtw==
+"@secretlint/secretlint-rule-preset-recommend@^13.0.4":
+  version "13.0.4"
+  resolved "https://registry.yarnpkg.com/@secretlint/secretlint-rule-preset-recommend/-/secretlint-rule-preset-recommend-13.0.4.tgz#45c8260b710c0ff6ae4aa7729aa644c2777f2813"
+  integrity sha512-Nbcr7tvyKuRF4BKh7RQSCEOaif4gFPH/qjK2ajcoUDGL7HAY/C6PzcsmVR1Y0qQCRqrBuMuXn1onXE+wxNNNsw==
 
 "@secretlint/source-creator@13.0.2":
   version "13.0.2"
